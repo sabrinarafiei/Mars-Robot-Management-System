@@ -1,0 +1,226 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Robot Dashboard</title>
+
+    <link rel="stylesheet" href="css/style_dashboard.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <img src="img/robot_logo.png">
+            </div>
+
+            <nav>
+                <a href="index.html" class="dashboard_button">
+                    <img src="img/home.png" style="width: 20px; height: auto;">
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="Robots.html" class="robots_button">
+                    <img src="img/robot_logo.png" style="width: 30px; height: auto;">
+                    <span>Robots</span>
+                </a>
+
+                <a href="power.html" class="power_button">
+                    <img src="img/power_logo.png" style="width: 20px; height: auto;">
+                    <span>Power</span>
+                </a>
+            
+            </nav>
+            
+
+                <section class="bottom-section">
+
+                <div class="status-card">
+
+                    <h3>Budget:
+                        <br>
+                        <span class="Budget">$</span></h3>
+
+                </div>
+
+
+
+            </section>
+
+                    <div class="time-card">
+
+                    <div class="clock">
+                            <h2><img src="img/earth_logo.png" class="earth_logo"> Earth Time</h2>
+                            <p class="earth-clock">00:00</p>
+                    </div>
+
+                    <div class="clock">
+                            <h2><img src="img/mars_logo.png" class="mars_logo"> Mars Time</h2>
+                            <p class="mars-clock">00:00</p>
+
+                    </div>
+
+                </div>
+
+
+
+
+        </aside>
+
+
+
+
+        <section class="filter-panel">
+
+            <h2>Robots</h2>
+
+
+<select id="robotFilter">
+
+    <option value="all">All Robots</option>
+    <option value="Mining">Miner Robot</option>
+    <option value="Repair">Repair Robot</option>
+    <option value="Transport">Transport Robot</option>
+    <option value="Science">Science Robot</option>
+
+</select>
+
+            <div class="robot-list"  id="robotList">
+
+
+            </div>
+
+        </section>
+
+
+
+        <main class="content">
+
+
+            <section class="robot-grid">
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-person-digging"></i></h3>
+                    <h2></h2>
+                    <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+
+                </article>
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-person-digging"></i></h3>
+                    <h2></h2>
+                    <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+                    
+                </article>
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-screwdriver-wrench"></i></h3>
+                    <h2></h2>
+                    <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+
+                </article>
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-screwdriver-wrench"></i></h3>
+                    <h2></h2>
+                    <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+
+                </article>
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-truck"></i></h3>
+                    <h2></h2>
+                    <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+
+                </article>
+
+                <article class="robot-card">
+                    <h3><i class="fa-solid fa-flask"></i></h3>
+                   <h2></h2>
+                <p class="battery"></p>
+                    <p class="requiredRobots"></p>
+                    <div class="status">
+                        <div class="status-fill"></div>
+                        <span>Pending</span>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+
+
+            
+
+        </main>
+
+    </div>
+
+
+
+
+<div class="custom-alert" id="customAlert">
+
+<div class="alert-box">
+
+    <img src="img/robot_logo.png">
+
+<h2 id="alertTitle">Wrong Robot</h2>
+
+
+    <p id="alertMessage">
+        This robot cannot perform this task.
+    </p>
+
+    <div class="recharge-progress">
+        <div class="recharge-fill"></div>
+    </div>
+
+    <button id="closeAlert">OK</button>
+
+    <button id="rechargeAll">
+        Recharge All Robots
+    </button>
+
+</div>
+
+</div>
+<script src="js/script.js"></script>
+<script src="js/script-dashboard.js"></script>
+</body>
+
+</html>

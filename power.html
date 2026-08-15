@@ -1,0 +1,144 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Robot Dashboard</title>
+
+    <link rel="stylesheet" href="css/style_power.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+<aside class="sidebar">
+
+            <div class="logo">
+                <img src="img/robot_logo.png">
+            </div>
+
+            <nav>
+                <a href="index.html" class="dashboard_button">
+                    <img src="img/home.png" style="width: 20px; height: auto;">
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="Robots.html" class="robots_button">
+                    <img src="img/robot_logo.png" style="width: 30px; height: auto;">
+                    <span>Robots</span>
+                </a>
+
+                <a href="power.html" class="power_button">
+                    <img src="img/power_logo.png" style="width: 20px; height: auto;">
+                    <span>Power</span>
+                </a>
+            
+            </nav>
+            
+
+                <section class="bottom-section">
+
+                <div class="status-card">
+
+                    <h3>Budget:
+                        <br>
+                        <span class="Budget">$</span></h3>
+
+                </div>
+
+
+
+            </section>
+
+                    <div class="time-card">
+
+                    <div class="clock">
+                            <h2><img src="img/earth_logo.png" class="earth_logo"> Earth Time</h2>
+                            <p class="earth-clock">00:00</p>
+                    </div>
+
+                    <div class="clock">
+                            <h2><img src="img/mars_logo.png" class="mars_logo"> Mars Time</h2>
+                            <p class="mars-clock">00:00</p>
+
+                    </div>
+
+                </div>
+
+
+
+
+        </aside>
+
+
+
+
+        
+
+
+
+
+
+        <main class="content">
+<div class="image-box">
+
+    <div class="top-menu">
+<button class="menu-toggle">
+<i class="fa-solid fa-chevron-down"></i>
+</button>
+
+    <div class="dropdown-menu">
+        <a><img src="img/robot_logo.png">robot 1</a>
+        <a><img src="img/robot_logo.png">robot 2</a>
+        <a><img src="img/robot_logo.png">robot 3</a>
+        <a><img src="img/robot_logo.png">robot 4</a>
+        <a><img src="img/robot_logo.png">robot 5</a>
+        <a><img src="img/robot_logo.png">robot 6</a>
+        <a href="#" id="addRobot">
+        <i class="fa-solid fa-plus"></i>
+        Add Robot
+        </a>
+    </div>
+</div>
+
+    <img id="background-img" src="img/mars_dust_storm.jpg">
+        <div>
+            <span class="station-power"> </span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+        </div>
+</div>
+
+        </main>
+
+    </div>    
+
+
+<script src="js/script.js"></script>
+<script src="js/script-power.js"></script>
+
+
+<div class="custom-alert" id="customAlert">
+
+    <div class="alert-box">
+
+        <img src="img/robot_logo.png">
+
+        <h2>Battery Full</h2>
+
+        <p>Your battery is already at 100%.<br>
+        You can't select another robot.</p>
+
+        <button id="closeAlert">OK</button>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

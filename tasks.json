@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Titanium Mining",
+        "type": "Mining",
+        "target": "Titanium",
+        "priority": "High",
+        "requiredRobots": 1,
+        "batteryCost": "20%",
+        "status": "Pending"
+    },
+    {
+        "name": "Silicon Mining",
+        "type": "Mining",
+        "target": "Silicon",
+        "priority": "Medium",
+        "requiredRobots": 1,
+        "batteryCost": "20%",
+        "status": "Pending"
+    },
+    {
+        "name": "Cargo Wheel Repair",
+        "type": "Repair",
+        "target": "Damaged Wheel",
+        "priority": "Medium",
+        "requiredRobots": 1,
+        "batteryCost": "15%",
+        "status": "Pending"
+    },
+    {
+        "name": "Robot Repair",
+        "type": "Repair",
+        "target": "Damaged Robots",
+        "priority": "High",
+        "requiredRobots": 1,
+        "batteryCost": "10%",
+        "status": "Pending"
+    },
+    {
+        "name": "Cargo Transport",
+        "type": "Transport",
+        "target": "Equipment",
+        "priority": "Medium",
+        "requiredRobots": 1,
+        "batteryCost": "15%",
+        "status": "Pending"
+    },
+    {
+        "name": "Scientific Sampling",
+        "type": "Science",
+        "target": "Mars Samples",
+        "priority": "Medium",
+        "requiredRobots": 1,
+        "batteryCost": "25%",
+        "status": "Pending"
+    }
+]

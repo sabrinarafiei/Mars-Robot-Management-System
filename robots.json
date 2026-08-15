@@ -1,0 +1,50 @@
+[
+    {
+        "name": "ECO1-Miner",
+        "type": "Mining",
+        "battery": 100,
+        "status": "Active",
+        "speed": "15 km\/h",
+        "weight": "100 kg"
+    },
+    {
+        "name": "ECO2-Miner",
+        "type": "Mining",
+        "battery": 60,
+        "status": "Active",
+        "speed": "20 km\/h",
+        "weight": "135 kg"
+    },
+    {
+        "name": "ERP1-Repair",
+        "type": "Repair",
+        "battery": 100,
+        "status": "Active",
+        "speed": "30 km\/h",
+        "weight": "150 kg"
+    },
+    {
+        "name": "ERP2-Repair",
+        "type": "Repair",
+        "battery": 100,
+        "status": "Active",
+        "speed": "10 km\/h",
+        "weight": "155 kg"
+    },
+    {
+        "name": "ECT1-Carrier",
+        "type": "Transport",
+        "battery": 100,
+        "status": "Active",
+        "speed": "40 km\/h",
+        "weight": "200 kg"
+    },
+    {
+        "name": "ESS-01",
+        "type": "Science",
+        "battery": 100,
+        "status": "Active",
+        "speed": "25 km\/h",
+        "weight": "100 kg"
+    }
+]

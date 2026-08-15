@@ -1,0 +1,730 @@
+[
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785434637,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785434645,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785434662,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785434728,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435039,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435049,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435068,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1785435068,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435695,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435708,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435736,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435852,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785435989,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785436013,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785469507,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785469530,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785469543,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785519059,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785519072,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1785519074,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ERP1-Repair",
+        "taskName": "Cargo Wheel Repair",
+        "startTime": 1785519076,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ERP2-Repair",
+        "taskName": "Robot Repair",
+        "startTime": 1785519077,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECT1-Carrier",
+        "taskName": "Cargo Transport",
+        "startTime": 1785519078,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ESS-01",
+        "taskName": "Scientific Sampling",
+        "startTime": 1785519078,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785519083,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785519089,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785519093,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1785519109,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785587541,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785587552,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785587565,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785587569,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785587571,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785589695,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785589712,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1785944927,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1785944929,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786200743,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786200819,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201171,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201301,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201378,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1786201384,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201392,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201395,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201396,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201489,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201605,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201626,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201629,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201631,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201637,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201640,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201651,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201813,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201832,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201834,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201835,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201837,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201839,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786201865,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786266453,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786266893,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786266900,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786266927,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786266929,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786267403,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786267443,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786267456,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786267961,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Silicon Mining",
+        "startTime": 1786267962,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ERP1-Repair",
+        "taskName": "Cargo Wheel Repair",
+        "startTime": 1786267963,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ERP2-Repair",
+        "taskName": "Robot Repair",
+        "startTime": 1786267964,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECT1-Carrier",
+        "taskName": "Cargo Transport",
+        "startTime": 1786267965,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ESS-01",
+        "taskName": "Scientific Sampling",
+        "startTime": 1786267966,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269640,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269658,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269813,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269830,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269845,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786269946,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270474,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270475,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270478,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270479,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270480,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270481,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO1-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270483,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270644,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270687,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    },
+    {
+        "robotName": "ECO2-Miner",
+        "taskName": "Titanium Mining",
+        "startTime": 1786270699,
+        "duration": 7,
+        "completed": true,
+        "reward": 1000000
+    }
+]
